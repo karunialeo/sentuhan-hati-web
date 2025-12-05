@@ -1,0 +1,23 @@
+/*
+------------
+Visit twitterbootstrap.org for more tut 
+-------------
+*/
+
+@import url('css/bootstrap-responsive.min.css');
+/* New styles */
+
+label.valid {
+	width: 24px;
+	height: 24px;
+	background: url(img/valid.png) center center no-repeat;
+	text-indent: -9999px;
+	float:right;
+	margin-right:-30px;
+}
+label.error {
+	color: red;
+	padding: 2px 8px;
+	margin-top: 2px;
+	font-size:12px;
+}

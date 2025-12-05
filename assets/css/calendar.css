@@ -1,0 +1,42 @@
+table{
+	border: 3px solid #009999;
+	border-collapse:collapse;
+	margin-top: 0px;
+	margin-left: 0px;
+	width:100%
+}
+td{
+	text-align: center;
+	border: 1px solid #e2e0e0;
+	font-size: 14px;
+	font-weight: normal;
+	color:#000;
+	padding:5px
+}
+th{
+	height: 50px;
+	padding-bottom: 8px;
+	background:#009999;
+	font-size: 20px;
+	color:#fff;
+	
+	
+}
+.prev_sign a, .next_sign a{
+	color:white;
+	text-decoration: none;
+}
+tr.week_name td{
+	font-size: 14px;
+	font-weight:600;
+	color:#F17062 !important;
+	width: 10px;
+	background-color: #fff;
+}
+.highlight{
+	background-color:#25BAE4;
+	color:white;
+	height: 27px;
+	padding:5px;
+	border-radius:5px;
+}
