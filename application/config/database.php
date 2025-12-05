@@ -48,11 +48,12 @@
 $active_group = 'default';
 $active_record = TRUE;
 
-$db['default']['hostname'] = 'localhost';
-$db['default']['username'] = 'sentuhan_db';
-$db['default']['password'] = 'sentuhan@2014';
-$db['default']['database'] = 'sentuhan_db2';
-$db['default']['dbdriver'] = 'mysql';
+$db['default']['hostname'] = getenv('DB_HOSTNAME');
+$db['default']['username'] = getenv('DB_USERNAME');
+$db['default']['password'] = getenv('DB_PASSWORD');
+$db['default']['database'] = getenv('DB_DATABASE');
+$db['default']['dbdriver'] = getenv('DB_DRIVER');
+$db['default']['port'] = getenv('DB_PORT');
 $db['default']['dbprefix'] = '';
 $db['default']['pconnect'] = TRUE;
 $db['default']['db_debug'] = TRUE;
